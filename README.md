@@ -16,11 +16,13 @@
 The 3d model looks like this:  
 ![3d render isometric](/media/3d-render-isometric.png)  
 ![3d render top](/media/3d-render-top.png)  
-The keycaps attach to the buttons in this manner. I had this idea after looking at bridges!  
+The keycaps attach to the buttons in this manner. I had this idea after looking at bridges! They are held by the mesh in the top case  
 ![towers](/media/towers.png)  
 ![3d pcb](/media/pcb-kicad.png)  
 ![schematic](/media/Scicalc.svg)  
 ![3d render opened](/media/3d-render-opened.png)  
+![top case](/media/case-top.png)  
+![bottom case](/media/case-bottom.png)  
 
 CAD model can be found [here](https://cad.onshape.com/documents/84fe92d66eafc534d9523f7c/w/e5f687d44fa54d018b5fb56d/e/4c7f7c65e5851fcead59abe7)!! View the PCB Online [here on Kicanvas](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FAhad732%2FScicalc%2Ftree%2Fmain%2FHardware)  
 
