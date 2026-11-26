@@ -52,6 +52,7 @@ BOM
 |U5                                          |rpi_rmc20452t                          |RM2                        |1       |7.05 |https://robu.in/product/raspberry-pi-radio-module-rmc20452t/                         |
 |U6                                          |VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm   |BQ24075RGT                 |3       |3.24 |https://www.lcsc.com/product-detail/C15464.html                                      |
 |Y1                                          |Crystal_SMD_3225-4Pin_3.2x2.5mm        |12 mhz                     |5       |0.59 |https://www.lcsc.com/product-detail/C46613546.html                                   |
+|                                            |                                       |3D Parts                   |2 pieces|8.00 |https://3ding.in/print/                                                              |
 |                                            |                                       |PCB + Stencil              |        |19.12|                                                                                     |
 |                                            |                                       |Parts Shipping             |        |6.09 |                                                                                     |
 |                                            |                                       |                           |Total   |74.36|                                                                                     |
