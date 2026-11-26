@@ -24989,7 +24989,7 @@
 			(uuid "c73cea69-428d-40c8-9fe6-ae22452887a4")
 		)
 		(embedded_fonts no)
-		(model "../3d_models/rpi_rmc20452t.step"
+		(model "C:/Users/keyaa/OneDrive/Desktop/keyaan/kicad/scicalc/3d/rpi_rmc20452t.step"
 			(offset
 				(xyz 0 0 0)
 			)
